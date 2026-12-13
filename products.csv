@@ -1,0 +1,11 @@
+﻿Product_ID,Product_Name,Category,Unit_Price,Unit_Cost,REVENUE
+101,Laptop,Electronics,850,650,200
+102,Smartphone,Electronics,500,350,150
+103,Headphones,Electronics,80,45,35
+104,Keyboard,Accessories,45,25,20
+105,Mouse,Accessories,25,12,13
+106,Office Chair,Furniture,180,110,70
+107,Desk,Furniture,250,160,90
+108,Printer,Office Equipment,220,145,75
+109,Monitor,Electronics,300,210,90
+110,USB Cable,Accessories,12,5,7
